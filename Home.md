@@ -1,1 +1,1 @@
-Welcome to the jdm-wp-missing-functions wiki!
+Information about the plugin, links to documentation and maybe some examples.
